@@ -12,3 +12,7 @@
 * Al-Ekram Elahee Hridoy
   * GitHub: alhridoy
   * Interests: open source, scalable systems, social impact tech
+
+* Adrian Ruiz Vasquez
+  * GitHub: ARUIZVASQUEZ
+  * Interests: applied mathematics, videos games, and sports (soccer, running, basketball)
