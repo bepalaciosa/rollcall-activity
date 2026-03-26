@@ -12,3 +12,7 @@
 * Al-Ekram Elahee Hridoy
   * GitHub: alhridoy
   * Interests: open source, scalable systems, social impact tech
+
+* Nathan Nail
+  * GitHub: nnail0
+  * Interests: consumer technology (and companies), right to repair, and ethical issues.
